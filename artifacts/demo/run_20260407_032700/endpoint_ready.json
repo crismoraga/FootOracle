@@ -1,0 +1,22 @@
+{
+  "ready": true,
+  "data_provider": "mock",
+  "data_ready_reason": "data_provider_mock",
+  "llm_primary_agents_enabled": false,
+  "llm_judge_agents_enabled": false,
+  "llm_provider": "local-ollama",
+  "llm_ready_reason": "llm_disabled",
+  "components": {
+    "data_provider": {
+      "ready": true,
+      "provider": "mock",
+      "reason": "data_provider_mock"
+    },
+    "llm_provider": {
+      "ready": true,
+      "provider": "local-ollama",
+      "enabled": false,
+      "reason": "llm_disabled"
+    }
+  }
+}

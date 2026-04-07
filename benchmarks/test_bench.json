@@ -1,0 +1,13 @@
+{
+  "dataset": "datasets/epl_backtest.json",
+  "output_dir": "artifacts/benchmarks/models_eval",
+  "runs": [
+    {
+      "name": "baseline-mock",
+      "settings": {
+        "model_provider": "mock",
+        "llm_primary_agents_enabled": false
+      }
+    }
+  ]
+}

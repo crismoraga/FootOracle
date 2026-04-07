@@ -1,0 +1,40 @@
+{
+  "config": {
+    "dataset": "datasets/epl_backtest.json",
+    "input_format": null,
+    "output_dir": "artifacts/benchmarks/models_eval",
+    "concurrency": null,
+    "force_refresh": false,
+    "runs": [
+      {
+        "name": "baseline-mock",
+        "settings": {
+          "model_provider": "mock",
+          "llm_primary_agents_enabled": false
+        }
+      }
+    ]
+  },
+  "generated_at": "2026-04-07T02:32:57.151066Z",
+  "results": [
+    {
+      "name": "baseline-mock",
+      "summary": {
+        "total": 1,
+        "succeeded": 1,
+        "failed": 0,
+        "accuracy": 1.0,
+        "avg_brier_score": 0.5471412497635226,
+        "avg_log_loss": 0.9090648917552706,
+        "ece": 0.2863209239747545,
+        "avg_confidence": 0.7136790760252455,
+        "avg_uncertainty": 0.5279963011351498,
+        "avg_calibration_weight": 0.12062443513130786,
+        "providers": {
+          "mock": 1
+        },
+        "generated_at": "2026-04-07T02:32:57.151066Z"
+      }
+    }
+  ]
+}

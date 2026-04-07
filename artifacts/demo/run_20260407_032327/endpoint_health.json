@@ -1,0 +1,10 @@
+{
+  "status": "ok",
+  "env": "development",
+  "lightning": "disabled",
+  "data_provider": "mock",
+  "model_version": "0.2.0",
+  "bookmaker_calibration": true,
+  "llm_primary_agents_enabled": false,
+  "llm_judge_agents_enabled": false
+}

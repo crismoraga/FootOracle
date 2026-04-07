@@ -1,0 +1,139 @@
+{
+  "match_id": "MOCK-39-ARS-CHE",
+  "generated_at": "2026-04-07T03:27:04.343187Z",
+  "request_id": "8a63a3c6-169d-4428-9939-9683bd10b625",
+  "one_x_two": {
+    "home_win": 0.4535025062000266,
+    "draw": 0.20189147808637878,
+    "away_win": 0.3446060157135946
+  },
+  "markets": {
+    "over_2_5_goals": 0.8310595733144494,
+    "both_teams_to_score": 0.6294045974493242,
+    "clean_sheet_home": 0.5219438653009024,
+    "clean_sheet_away": 0.41145247601094026
+  },
+  "scoreline": {
+    "home_goals": 2,
+    "away_goals": 1
+  },
+  "home_projection": {
+    "expected_goals": 1.647933067169367,
+    "expected_goals_against": 1.3385571771574727,
+    "shots_total": 9.06363186943152,
+    "shots_on_target": 3.0816348356067165,
+    "possession_pct": 48.793210890450304,
+    "corners": 1.9939990112749342,
+    "yellow_cards": 1.7010362678292787,
+    "red_cards": 0.037577720087195926
+  },
+  "away_projection": {
+    "expected_goals": 1.3385571771574727,
+    "expected_goals_against": 1.647933067169367,
+    "shots_total": 7.3620644743661,
+    "shots_on_target": 2.503101921284474,
+    "possession_pct": 51.20678910954969,
+    "corners": 1.6196541843605419,
+    "yellow_cards": 1.7010362678292787,
+    "red_cards": 0.037577720087195926
+  },
+  "confidence": 0.7542486884805166,
+  "rationale": [
+    "h2h_primary: ajuste de forma reciente",
+    "h2h_primary: señales tácticas y contexto",
+    "psychology_primary: ajuste de forma reciente",
+    "psychology_primary: señales tácticas y contexto",
+    "weather_primary: ajuste de forma reciente",
+    "weather_primary: señales tácticas y contexto",
+    "referee_primary: ajuste de forma reciente",
+    "referee_primary: señales tácticas y contexto",
+    "calibración_bookmaker_aplicada(w=0.115)",
+    "momentum_contextual_aplicado(shift=-0.008)"
+  ],
+  "audit": [
+    {
+      "role": "tactical_primary",
+      "backup_role": "committee",
+      "confidence": 0.6858823529411765,
+      "corrected": false,
+      "correction_reason": null
+    },
+    {
+      "role": "form_primary",
+      "backup_role": "committee",
+      "confidence": 0.5541176470588236,
+      "corrected": false,
+      "correction_reason": null
+    },
+    {
+      "role": "injury_primary",
+      "backup_role": "committee",
+      "confidence": 0.7229411764705883,
+      "corrected": false,
+      "correction_reason": null
+    },
+    {
+      "role": "context_primary",
+      "backup_role": "committee",
+      "confidence": 0.6707843137254902,
+      "corrected": false,
+      "correction_reason": null
+    },
+    {
+      "role": "h2h_primary",
+      "backup_role": "committee",
+      "confidence": 0.8972549019607843,
+      "corrected": false,
+      "correction_reason": null
+    },
+    {
+      "role": "psychology_primary",
+      "backup_role": "committee",
+      "confidence": 0.8409803921568628,
+      "corrected": false,
+      "correction_reason": null
+    },
+    {
+      "role": "weather_primary",
+      "backup_role": "committee",
+      "confidence": 0.7929411764705883,
+      "corrected": false,
+      "correction_reason": null
+    },
+    {
+      "role": "referee_primary",
+      "backup_role": "committee",
+      "confidence": 0.7819607843137255,
+      "corrected": false,
+      "correction_reason": null
+    }
+  ],
+  "diagnostics": {
+    "total_agents": 8,
+    "corrected_agents": 0,
+    "average_confidence": 0.743357843137255
+  },
+  "model_version": "0.2.0",
+  "data_provider": "mock",
+  "calibration_weight": 0.11469112930972444,
+  "momentum_shift": -0.007760752941176471,
+  "evidence": {
+    "provider": "mock",
+    "quality_score": 0.9,
+    "fallback_used": false,
+    "bookmaker_prior_used": true,
+    "notes": [
+      "mock_provider_active",
+      "bookmaker_prior_sintetico",
+      "market_calibration_active"
+    ]
+  },
+  "risk": {
+    "level": "medium",
+    "uncertainty_score": 0.5083086967533248,
+    "consensus_entropy": 0.9546295628832883,
+    "flags": [
+      "high_entropy_distribution"
+    ]
+  }
+}

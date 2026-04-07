@@ -1,0 +1,8 @@
+GET /health -> 200 [2.81 ms]
+GET /health/ready -> 200 [1.71 ms]
+GET /v1/competitions -> 200 [1.62 ms]
+GET /v1/competitions/39/matches -> 200 [1.62 ms]
+POST /v1/predictions -> 200 [4.32 ms]
+POST /v1/evaluation/batch -> 200 [4.55 ms]
+GET /v1/system/metrics -> 200 [1.61 ms]
+GET /v1/observability/slo -> 200 [1.62 ms]

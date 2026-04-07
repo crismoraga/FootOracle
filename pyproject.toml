@@ -1,0 +1,60 @@
+[project]
+name = "footoracle"
+version = "0.1.0"
+description = "Sistema multiagente para predicción de fútbol con validación cruzada"
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+  "agentlightning>=0.3.0,<0.4",
+  "cachetools>=6.2.0",
+  "fastapi>=0.116.0",
+  "httpx>=0.28.1",
+  "orjson>=3.11.3",
+  "pydantic>=2.11.4",
+  "pydantic-settings>=2.11.0",
+  "rapidfuzz==3.14.3",
+  "python-dotenv>=1.1.1",
+  "streamlit>=1.44.0",
+  "structlog>=25.4.0",
+  "tenacity>=9.1.2",
+  "uvicorn[standard]>=0.35.0"
+]
+
+[dependency-groups]
+dev = [
+  "mypy>=1.18.2",
+  "pytest>=8.4.2",
+  "pytest-asyncio>=1.2.0",
+  "ruff>=0.14.0",
+  "types-cachetools>=6.2.0.20260214"
+]
+
+[build-system]
+requires = ["hatchling>=1.27.0"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = true
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["A", "ASYNC", "B", "C4", "E", "F", "I", "N", "RUF", "S", "SIM", "UP"]
+ignore = ["S101"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+plugins = ["pydantic.mypy"]
+mypy_path = ["src"]
+warn_unused_ignores = true
+warn_redundant_casts = true
+warn_unreachable = true
+disallow_any_generics = true

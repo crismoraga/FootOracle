@@ -1,0 +1,10 @@
+{
+  "status": "healthy",
+  "p95_latency_ms": 1.041857200107188,
+  "p99_latency_ms": 1.0485898401384475,
+  "error_rate": 0.0,
+  "cache_hit_rate": 0.3333333333333333,
+  "fallback_rate": 0.0,
+  "requests_total": 3,
+  "updated_at": "2026-04-07T03:23:32.191467Z"
+}
